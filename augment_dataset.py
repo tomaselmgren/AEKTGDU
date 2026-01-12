@@ -16,8 +16,8 @@ import faiss
 # -------------------------
 # Configuration
 # -------------------------
-EXPERT_CSV   = "data/alessia_reconfigs.csv"    # cols: FR,DP,PV, FR_prime,DP_prime,PV_prime 
-DATA_CSV     = "data/10k_triples_dataset.csv"                    # cols: product,category,brand,year,problem_description,FR,DP,PV
+EXPERT_CSV   = "data/expert_reconfig.csv"         # cols: FR,DP,PV, FR_prime,DP_prime,PV_prime 
+DATA_CSV     = "data/baseline_dataset.csv"       # cols: product,category,brand,year,problem_description,FR,DP,PV
 
 MODEL_NAME   = "all-MiniLM-L6-v2"
 K_NEIGHBORS  = 50        # retrieve this many nearest neighbors per column before filtering
